@@ -1,0 +1,37 @@
+{
+  "name": "islamic-history",
+  "version": "1.0.0",
+  "description": "Islamic History — ইসলামী ইতিহাসের এই দিনে | সীরাত, খেলাফত, মুসলিম মনীষী ও ইসলামী ঐতিহ্যের দৈনিক কার্ড প্ল্যাটফর্ম | Royal Technologies",
+  "main": "index.html",
+  "scripts": {
+    "admin": "node scripts/admin-server.js",
+    "generate": "node scripts/generate-history.js",
+    "init-db": "node scripts/init-db.js",
+    "import": "node scripts/import-data.js",
+    "audit": "node scripts/audit-calendar.js",
+    "test": "node scripts/generate-history.js --preview"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.0.13"
+  },
+  "optionalDependencies": {
+    "@napi-rs/canvas-linux-x64-gnu": "^1.0.13",
+    "@napi-rs/canvas-linux-x64-musl": "^1.0.13",
+    "@napi-rs/canvas-darwin-x64": "^1.0.13",
+    "@napi-rs/canvas-darwin-arm64": "^1.0.13",
+    "@napi-rs/canvas-linux-arm64-gnu": "^1.0.13",
+    "@napi-rs/canvas-linux-arm64-musl": "^1.0.13"
+  },
+  "keywords": [
+    "islamic-history",
+    "history-card-generator",
+    "on-this-day",
+    "seerah",
+    "khilafah",
+    "islamic-golden-age",
+    "bengal-islam",
+    "royal-technologies"
+  ],
+  "author": "Royal Technologies (https://www.royaltechbd.com/)",
+  "license": "MIT"
+}

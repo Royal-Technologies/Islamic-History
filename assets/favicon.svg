@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#042118"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#d4af37" stroke-width="2"/>
+  <!-- Mosque Dome & Crescent -->
+  <path d="M16 48 L48 48 L48 34 L16 34 Z" fill="none" stroke="#d4af37" stroke-width="2"/>
+  <path d="M18 34 C18 22, 32 16, 32 16 C32 16, 46 22, 46 34 Z" fill="#d4af37" fill-opacity="0.22" stroke="#d4af37" stroke-width="2"/>
+  <line x1="32" y1="10" x2="32" y2="16" stroke="#d4af37" stroke-width="2"/>
+  <path d="M35 8 A5 5 0 1 0 35 14 A3.8 3.8 0 1 1 35 8 Z" fill="#d4af37"/>
+  <rect x="28" y="39" width="8" height="9" rx="4" fill="#d4af37"/>
+  <line x1="12" y1="50" x2="52" y2="50" stroke="#d4af37" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
