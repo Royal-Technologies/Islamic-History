@@ -1,144 +1,169 @@
+<div align="center">
+
+# بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+
 # 🕌 Islamic History — ইসলামী ইতিহাসের এই দিনে
 
-### সীরাত, খেলাফত, মুসলিম মনীষী-বিজ্ঞানী এবং বাংলা ও বিশ্ব উম্মাহর গৌরবময় ইতিহাসের স্বয়ংক্রিয় কার্ড জেনারেশন প্ল্যাটফর্ম।
+**সীরাত, খেলাফত, মুসলিম মনীষী-বিজ্ঞানী এবং বাংলা ও বিশ্ব উম্মাহর গৌরবময় ইতিহাসের স্বয়ংক্রিয় ১০৮০×১০৮০ কার্ড ও ডিজিটাল আর্কাইভ প্ল্যাটফর্ম।**
 
-**লাইভ ওয়েবসাইট:** [https://royal-technologies.github.io/Islamic-History/](https://royal-technologies.github.io/Islamic-History/)  
-**কারিগরি সহায়তায়:** [Royal Technologies](https://www.royaltechbd.com/)
+[![Live Website](https://img.shields.io/badge/🌐_লাইভ_ওয়েবসাইট-GitHub_Pages-065f46?style=for-the-badge)](https://royal-technologies.github.io/Islamic-History/)
+[![Royal Technologies](https://img.shields.io/badge/🏢_কারিগরি_সহায়তা-Royal_Technologies-D4AF37?style=for-the-badge)](https://www.royaltechbd.com)
+[![License: MIT](https://img.shields.io/badge/License-MIT-047857?style=for-the-badge)](LICENSE)
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-065f46?logo=github&logoColor=white)](https://royal-technologies.github.io/Islamic-History/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Database: SQLite](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![Renderer](https://img.shields.io/badge/Renderer-1080%C3%971080%20PNG-D4AF37)](https://github.com/Brooooooklyn/canvas)
-[![GitHub Actions](https://img.shields.io/badge/Automation-GitHub%20Actions-2088FF?logo=github-actions&logoColor=white)](https://github.com/features/actions)
-[![Website](https://img.shields.io/badge/Website-royaltechbd.com-D4AF37)](https://www.royaltechbd.com/)
+[![Events](https://img.shields.io/badge/Verified_Events-801%2B-10B981?style=flat-square)](database/items.json)
+[![Coverage](https://img.shields.io/badge/Calendar_Coverage-366_Days_(0_Empty)-0284C7?style=flat-square)](scripts/audit-calendar.js)
+[![Styles](https://img.shields.io/badge/Card_Designs-200_Styles_(20×10)-B45309?style=flat-square)](templates/history-card.js)
+[![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Database](https://img.shields.io/badge/Database-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+[![GitHub Actions](https://img.shields.io/badge/Automation-GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)](https://github.com/features/actions)
 
----
+<br />
 
-## 🌟 প্রজেক্টের পরিচিতি (Overview)
+<a href="cards/today.png">
+  <img src="cards/today.png" alt="Islamic History — আজকের ইসলামী ইতিহাস কার্ড" width="440" />
+</a>
 
-**Islamic History (ইসলামিক হিস্ট্রি)** হলো কেবলমাত্র ইসলামী ইতিহাসের জন্য নির্মিত একটি পূর্ণাঙ্গ স্বয়ংক্রিয় কার্ড জেনারেশন ও ওয়েব আর্কাইভ প্ল্যাটফর্ম। প্রতিদিনের ক্যালেন্ডার তারিখ ও হিজরি পঞ্জিকার সমন্বয়ে এটি ৩টি মূল ক্যাটাগরিতে বছরের **সকল ৩৬৬ দিনের** (২৯ ফেব্রুয়ারিসহ) প্রামাণ্য ইসলামী ইতিহাস সংরক্ষণ ও প্রদর্শন করে:
+*চিত্র: প্রতিদিন স্বয়ংক্রিয়ভাবে প্রকাশিত আজকের ১০৮০×১০৮০ ইসলামী ইতিহাস কার্ড (`cards/today.png`)*
 
-1. **🕌 সীরাত ও খেলাফত (`khilafah`):** নবীজি (সা.)-এর সীরাত, খিলাফতে রাশেদা, উমাইয়া, আব্বাসীয়, সেলজুক, আইয়ুবি, মামলুক, উসমানীয় ও মুঘল যুগের ঐতিহাসিক মোড় ও সন্ধি।
-2. **📚 মনীষী ও বিজ্ঞান (`scholars`):** হাদিস-তাফসির-ফিকহের ইমামগণ, ইসলামী স্বর্ণযুগের মুসলিম বিজ্ঞানী, মাদরাসা ও ঐতিহ্যবাহী জ্ঞানকেন্দ্রের অবদান।
-3. **🌍 বাংলার ইসলাম ও উম্মাহ (`ummah`):** বঙ্গভূমিতে ইসলামের আগমন, মসজিদ-স্থাপত্য, মুসলিম উম্মাহর স্বাধীনতা সংগ্রাম ও বিশ্ব মুসলিম ঐতিহ্য।
-
----
-
-## ✨ মূল বৈশিষ্ট্যসমূহ (Key Features)
-
-* 📅 **৩৬৬ দিনের পূর্ণাঙ্গ ইসলামী ডেটাবেজ (`৮০১+` ইভেন্ট):**
-  - জানুয়ারি থেকে ডিসেম্বর পর্যন্ত প্রতিটি দিনে ন্যূনতম **২ থেকে ৪টি** করে যাচাইকৃত ইসলামী ঐতিহাসিক ঘটনা সংরক্ষিত রয়েছে।
-  - নির্দিষ্ট দিনের কম ব্যবহৃত (`used_count ASC`) ও অগ্রাধিকারপ্রাপ্ত ঘটনাকে স্বয়ংক্রিয়ভাবে বাছাই করে **১০৮০×১০৮০ পিক্সেল** সোশ্যাল কার্ড তৈরি হয়।
-* 🕌 **ইসলামিক আর্ট, ক্যালিগ্রাফি ও ২০০টি স্টাইল (২০টি লেআউট × ১০টি রয়্যাল থিম):**
-  - কার্ডের শীর্ষে **Amiri** ফন্টে `بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ` ক্যালিগ্রাফি, রুবুল হিজব (`۞`), হিলাল অর্ধচন্দ্র (`☪`), ৮-কোণা ইসলামী গিরিহ জালি প্যাটার্ন ও হিজরি-খ্রিস্টাব্দ দ্বৈত ব্যানার।
-  - **১০টি স্থাপত্য ফ্রেম:** `mihrab-arch`, `royal-minimal`, `geometric-mandala`, `illuminated-manuscript`, `iznik-tiles`, `architectural-pillars`, `celestial-crescent`, `alhambra-palace`, `octagram-medallion`, `kiswah-gold-ribbon`।
-  - **১০টি ইসলামী সিনিক ব্যাকগ্রাউন্ড:** `scenic-mountain-twilight`, `scenic-kaaba-parchment`, `scenic-rehal-quran`, `scenic-desert-stars`, `scenic-golden-clouds`, `scenic-mosque-dusk`, `scenic-medina-sanctuary`, `scenic-alabaster-gold`, `scenic-crimson-horizon`, `scenic-kiswah-night`।
-  - **১০টি রয়্যাল কালার থিম:** `royal-emerald`, `midnight-navy`, `imperial-black`, `warm-parchment`, `royal-maroon`, `ottoman-turquoise`, `desert-amber`, `amethyst-violet`, `andalusian-mihrab`, `classic-ivory`।
-* 🔤 **খাঁটি ভেক্টর ইসলামী অলংকরণ ও দ্বৈত ফন্ট:**
-  - অফলাইনে **Hind Siliguri** (বাংলা) ও **Amiri** (আরবি) ফন্ট সংযুক্ত থাকায় উইন্ডোজ ও লিনাক্স (GitHub Actions) উভয় পরিবেশেই নিখুঁত টাইপোগ্রাফি রেন্ডার হয়।
-* 🌐 **ইন্টারেক্টিভ ওয়েব ডিরেক্টরি (`index.html`) ও লোকাল অ্যাডমিন (`admin.html`):**
-  - লাইভ সার্চ, ক্যাটাগরি ও মাস-তারিখ ফিল্টার, ডার্ক/লাইট মোড এবং যেকোনো দিনের তাৎক্ষণিক ১০৮০×১০৮০ PNG কার্ড ডাউনলোড সুবিধা।
-  - `127.0.0.1:3401`-এ চালিত নিরাপদ লোকালহোস্ট অ্যাডমিন ড্যাশবোর্ড এবং Laragon PHP সাপোর্ট (`api/admin.php`)।
+</div>
 
 ---
 
-## 📁 প্রজেক্ট স্ট্রাকচার (Project Structure)
+## 🌟 প্রজেক্ট পরিচিতি (Overview)
+
+**Islamic History (ইসলামিক হিস্ট্রি)** একটি সম্পূর্ণ স্বয়ংক্রিয় ও শতভাগ **ইসলামী ইতিহাসে নিবেদিত** ডেইলি কার্ড জেনারেশন ও আর্কাইভ প্ল্যাটফর্ম। গ্রেগরিয়ান ক্যালেন্ডারের **৩৬৬ দিনের (২৯ ফেব্রুয়ারিসহ)** প্রতিটি দিনের জন্য প্রামাণ্য সন ও হিজরি তারিখসহ ইসলামী ইতিহাসের গুরুত্বপূর্ণ অধ্যায়সমূহ এতে সংরক্ষিত রয়েছে।
+
+| ক্যাটাগরি | আইডি | বিষয়বস্তু ও পরিসর | সংরক্ষিত ইভেন্ট |
+|:---|:---|:---|:---:|
+| 🕌 **সীরাত ও খেলাফত** | `khilafah` | মহানবী (সা.)-এর সীরাত, খিলাফতে রাশেদা, উমাইয়া, আব্বাসীয়, সেলজুক, আইয়ুবি, মামলুক, উসমানীয় ও মুঘল যুগ | **৩৭৭+** |
+| 📚 **মনীষী ও বিজ্ঞান** | `scholars` | সিহাহ সিত্তাহ ও চার মাজহাবের ইমাম, মুফাসসির, ইসলামী স্বর্ণযুগের মুসলিম বিজ্ঞানী ও দেওবন্দ-নদওয়া-আল আজহার ঐতিহ্য | **১৯৯+** |
+| 🌍 **বাংলার ইসলাম ও উম্মাহ** | `ummah` | বাংলায় ইসলামের আগমন, মসজিদ স্থাপত্য, উপনিবেশবিরোধী মুসলিম সংগ্রাম ও বিশ্ব মুসলিম উম্মাহর ইতিহাস | **২২৫+** |
+
+> [!NOTE]
+> ৩৬৬ দিনের প্রতিটি দিনেই **কমপক্ষে ২ থেকে ৪টি** করে যাচাইকৃত ইসলামী ঐতিহাসিক ঘটনা রয়েছে (**০টি ফাঁকা দিন**)।
+
+---
+
+## 🎨 ইসলামী কার্ড আর্কিটেকচার (২০০টি প্রিমিয়াম স্টাইল)
+
+প্রতিটি কার্ড **১০৮০×১০৮০ পিক্সেল** মাপে তৈরি হয় এবং **Amiri** (আরবি ক্যালিগ্রাফি) ও **Hind Siliguri** (বাংলা) ফন্টসহ খাঁটি ভেক্টর ইসলামী জ্যামিতিক নকশায় রেন্ডার করা হয়:
+
+* ✍️ **আরবি ক্যালিগ্রাফি শীর্ষক:** প্রতি কার্ডের শীর্ষে `بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ`, রুবুল হিজব (`۞`), হিলাল অর্ধচন্দ্র (`☪`) ও হিজরি-খ্রিস্টাব্দ দ্বৈত ব্যানার।
+* 🔷 **৮-কোণা গিরিহ জ্যামিতি:** ইসলামী ঐতিহ্যবাহী গিরিহ প্যাটার্ন, মেহরাব খিলান, মিনার ও গম্বুজের শৈল্পিক জলছাপ।
+* 🔤 **জিরো গ্লিফ ত্রুটি:** কোনো ডিভাইস বা লিনাক্স/উইন্ডোজ সার্ভারে ফন্ট ভেঙে যাওয়ার ঝুঁকি নেই।
+
+<details>
+<summary>🖼️ <b>২০টি ইসলামিক লেআউট ও ১০টি রয়্যাল কালার থিমের পূর্ণ তালিকা দেখতে ক্লিক করুন</b></summary>
+
+<br />
+
+| স্থাপত্য ফ্রেম (১–১০) | সিনিক ইসলামিক ব্যাকগ্রাউন্ড (১১–২০) | ১০টি রয়্যাল কালার থিম |
+|:---|:---|:---|
+| `mihrab-arch` (মেহরাব আর্চ) | `scenic-mountain-twilight` (গোধূলি পাহাড়) | `royal-emerald` (পান্না সবুজ) |
+| `royal-minimal` (রুবুল হিজব ফ্রেম) | `scenic-kaaba-parchment` (কাবা পাণ্ডুলিপি) | `midnight-navy` (গভীর নীলকান্ত) |
+| `geometric-mandala` (গিরিহ রোজেট) | `scenic-rehal-quran` (রেহাল ও কিতাব) | `imperial-black` (কাবার গিলাফ ব্ল্যাক) |
+| `illuminated-manuscript` (মদিনা পাণ্ডুলিপি) | `scenic-desert-stars` (মরুভূমি ও হিলাল) | `warm-parchment` (ভিন্টেজ পাণ্ডুলিপি) |
+| `iznik-tiles` (অটোমান ইজনিক) | `scenic-golden-clouds` (সোনালী প্রভাত) | `royal-maroon` (দামেস্ক মেরুন) |
+| `architectural-pillars` (স্তম্ভ ও তোরণ) | `scenic-mosque-dusk` (গোধূলি মসজিদ) | `ottoman-turquoise` (তোপকাপি ফিরোজা) |
+| `celestial-crescent` (হিলাল নক্ষত্র) | `scenic-medina-sanctuary` (মদিনা রওজা আভা) | `desert-amber` (জাফরান স্বর্ণ) |
+| `alhambra-palace` (আন্দালুসীয় আলহামব্রা) | `scenic-alabaster-gold` (শুভ্র মার্বেল ও সোনা) | `amethyst-violet` (প্রশান্ত বেগুনি) |
+| `octagram-medallion` (আটকোণা সিল) | `scenic-crimson-horizon` (আন্দালুসীয় দিগন্ত) | `andalusian-mihrab` (কর্ডোবা স্থাপত্য) |
+| `kiswah-gold-ribbon` (গিলাফ হিজাম) | `scenic-kiswah-night` (কাবার কালো রেশম) | `classic-ivory` (শুভ্র আইভরি) |
+
+</details>
+
+---
+
+## 📁 প্রজেক্ট স্ট্রাকচার
 
 ```text
 Islamic History/
-├── index.html                   # সাধারণ দর্শকদের জন্য ওয়েব ডিরেক্টরি (Read-Only)
-├── admin.html                   # লোকালহোস্ট অ্যাডমিন ড্যাশবোর্ড (Localhost Only)
-├── package.json                 # ডিপেন্ডেন্সি ও এনপিএম স্ক্রিপ্টসমূহ
+├── index.html                   # ওয়েব আর্কাইভ ও লাইভ কার্ড প্রিভিউয়ার (Read-Only)
+├── admin.html                   # লোকালহোস্ট অ্যাডমিন ড্যাশবোর্ড (Strict Localhost Only)
+├── api/admin.php                # Laragon PHP লোকাল অ্যাডমিন এপিআই
 ├── assets/
-│   ├── css/style.css            # রেসপনসিভ ওয়েব UI স্টাইলশীট
-│   ├── js/app.js                # ফ্রন্টএন্ড ফিল্টারিং ও লাইভ ক্যানভাস প্রিভিউ
-│   ├── fonts/                   # অফলাইন Hind Siliguri ও Amiri ফন্টসমূহ
-│   └── favicon.svg              # ব্র্যান্ড আইকন
-├── api/
-│   └── admin.php                # Laragon PHP লোকাল এপিআই হ্যান্ডলার
+│   ├── css/style.css            # ডার্ক/লাইট মোড রেসপনসিভ ডিজাইন
+│   ├── js/app.js                # লাইভ সার্চ, ফিল্টার ও ক্যানভাস এক্সপোর্ট
+│   └── fonts/                   # অফলাইন Hind Siliguri ও Amiri ফন্ট
 ├── database/
-│   ├── seeds/                   # ০১ থেকে ১২—মাসভিত্তিক ৩৬৬ দিনের ইসলামী সিড JSON
-│   ├── islamic_history.sqlite   # মূল SQLite ডাটাবেজ
-│   ├── schema.sql               # ডাটাবেজ স্কিমা ও ইনডেক্স
-│   ├── items.json               # ফ্রন্টএন্ডের জন্য স্বয়ংক্রিয়ভাবে সিঙ্ককৃত JSON
-│   └── seed-history.json        # বাছাইকৃত প্রাথমিক ৪টি+ শীর্ষ ইভেন্ট স্যাম্পল
-├── templates/
-│   └── history-card.js          # ১০৮০×১০৮০ ইসলামিক কার্ড ক্যানভাস ইঞ্জিন
+│   ├── seeds/                   # ০১–১২ মাসের ৩৬৬ দিনের ইসলামী ঐতিহাসিক JSON সিড
+│   ├── islamic_history.sqlite   # মূল SQLite ডেটাবেজ (৮০১+ ইভেন্ট)
+│   ├── items.json               # ওয়েব ফ্রন্টএন্ডের জন্য সিঙ্ককৃত JSON
+│   └── schema.sql               # ডেটাবেজ টেবিল ও ইনডেক্স
+├── templates/history-card.js    # ১০৮০×১০৮০ ইসলামিক কার্ড রেন্ডারিং ইঞ্জিন
 ├── scripts/
 │   ├── admin-server.js          # লোকাল অ্যাডমিন সার্ভার (127.0.0.1:3401)
-│   ├── audit-calendar.js        # ৩৬৬ দিনের ক্যালেন্ডার কাভারেজ অডিটর
-│   ├── db.js                    # SQLite (node:sqlite) ডাটাবেজ অ্যাডাপ্টার
 │   ├── generate-history.js      # দৈনিক কার্ড ও সোশ্যাল ক্যাপশন জেনারেটর
-│   ├── import-all-seeds.js      # ১২ মাসের সব সিড ফাইল ইম্পোর্টার
-│   ├── import-data.js           # কাস্টম JSON বাল্ক ইম্পোর্টার
-│   ├── import-seed-json.js      # একক সিড JSON আপলোডার
-│   ├── init-db.js               # ডাটাবেজ ইনিশিয়ালাইজেশন
-│   ├── setup-scheduler.ps1      # Windows Task Scheduler অটোমেশন সেটআপ
-│   └── trigger-history.ps1      # লোকাল শিডিউলার ট্রিগার স্ক্রিপ্ট
-├── cards/
-│   ├── today.png                # আজকের সর্বশেষ জেনারেটেড ১০৮০×১০৮০ কার্ড
-│   ├── today.json               # সোশ্যাল মিডিয়া ক্যাপশন ও ইভেন্ট মেটাডাটা
-│   ├── today-data.js            # ব্রাউজার ফলব্যাক ডেটা
-│   └── IH-YYYYMMDD-XXXX.png     # দৈনিক জেনারেটেড কার্ড আর্কাইভ
-└── .github/workflows/
-    └── daily-history.yml        # প্রতিদিন স্বয়ংক্রিয়ভাবে কার্ড জেনারেশন ও পুশ ওয়ার্কফ্লো
+│   ├── import-all-seeds.js      # ১২ মাসের সব সিড ইম্পোর্টার
+│   ├── audit-calendar.js        # ৩৬৬ দিনের পূর্ণাঙ্গ কভারেজ অডিটর
+│   └── setup-scheduler.ps1      # Windows Task Scheduler সেটআপ স্ক্রিপ্ট
+└── cards/
+    ├── today.png                # আজকের পোস্ট-রেডি ১০৮০×১০৮০ কার্ড
+    ├── today.json               # ক্যাপশন, হিজরি ও ইভেন্ট মেটাডাটা
+    └── IH-YYYYMMDD-XXXX.png     # দৈনিক আর্কাইভ কার্ড
 ```
 
 ---
 
-## 🚀 লোকাল রান ও কমান্ডসমূহ (Local Usage)
-
-প্রথমবার চালানোর আগে প্রজেক্ট ডিরেক্টরিতে ডিপেন্ডেন্সি ইনস্টল করুন:
+## 🚀 লোকাল ব্যবহার ও কমান্ডসমূহ
 
 ```bash
+# ১. ডিপেন্ডেন্সি ইনস্টল
 npm install
-```
 
-### ১. লোকাল অ্যাডমিন ড্যাশবোর্ড চালু করা:
-```bash
+# ২. লোকাল অ্যাডমিন ড্যাশবোর্ড চালু করা (http://127.0.0.1:3401/admin.html)
 npm run admin
-```
-> ব্রাউজারে `http://127.0.0.1:3401/admin.html` ওপেন হবে। এখান থেকে নতুন ইসলামী ঐতিহাসিক ইভেন্ট যুক্ত, সম্পাদনা ও প্রিভিউ টেস্ট করা যাবে।
 
-### ২. আজকের কার্ড জেনারেট করা:
-```bash
+# ৩. আজকের কার্ড জেনারেট করা
 npm run generate
-```
 
-নির্দিষ্ট ক্যাটাগরি, তারিখ বা থিম দিয়ে টেস্ট করতে:
-```bash
-# শুধুমাত্র সীরাত ও খেলাফত ক্যাটাগরি:
-node scripts/generate-history.js --category=khilafah
-
-# নির্দিষ্ট লেআউট ও থিমে প্রিভিউ:
-node scripts/generate-history.js --preview --layout=mihrab-arch --theme=royal-emerald
-
-# নির্দিষ্ট তারিখের কার্ড (YYYY-MM-DD):
+# ৪. নির্দিষ্ট ক্যাটাগরি / থিম / লেআউট বা তারিখে টেস্ট করা
+node scripts/generate-history.js --category=khilafah --layout=mihrab-arch --theme=royal-emerald
 node scripts/generate-history.js --date=2026-05-29
-```
 
-### ৩. সব মাসের সিড রিলোড ও ক্যালেন্ডার অডিট:
-```bash
-node scripts/import-all-seeds.js
+# ৫. ৩৬৬ দিনের ডেটাবেজ কভারেজ অডিট
 npm run audit
 ```
 
 ---
 
-## 🤖 সোশ্যাল মিডিয়া ও অটোমেশন লিঙ্ক (Raw Automation URLs)
+## 🤖 সোশ্যাল অটোমেশন ও লাইভ ফিড
 
-* 🖼️ **আজকের পোস্ট-রেডি কার্ড (১০৮০×১০৮০ PNG):**  
-  [https://raw.githubusercontent.com/Royal-Technologies/Islamic-History/main/cards/today.png](https://raw.githubusercontent.com/Royal-Technologies/Islamic-History/main/cards/today.png)
+* 🖼️ **আজকের ইমেজ (Raw PNG):** [`cards/today.png`](https://raw.githubusercontent.com/Royal-Technologies/Islamic-History/main/cards/today.png)
+* 📋 **আজকের ক্যাপশন ও ডেটা (Raw JSON):** [`cards/today.json`](https://raw.githubusercontent.com/Royal-Technologies/Islamic-History/main/cards/today.json)
 
-* 📋 **আজকের ক্যাপশন ও মেটাডাটা (JSON):**  
-  [https://raw.githubusercontent.com/Royal-Technologies/Islamic-History/main/cards/today.json](https://raw.githubusercontent.com/Royal-Technologies/Islamic-History/main/cards/today.json)
-
-গিটহাব অ্যাকশনস (`.github/workflows/daily-history.yml`) প্রতিদিন বাংলাদেশ সময় রাত **১২:০৫ (18:05 UTC)** এবং ব্যাকআপ হিসেবে ভোর **০৫:০০ (23:00 UTC)**-এ স্বয়ংক্রিয়ভাবে নতুন কার্ড তৈরি করে রিপোজিটরিতে আপডেট করে দেয়।
+| অটোমেশন স্লট | বাংলাদেশ সময় (BST) | আন্তর্জাতিক সময় (UTC) | ওয়ার্কফ্লো |
+|:---|:---|:---|:---|
+| **দৈনিক মূল আপডেট** | রাত **১২:০৫** | `18:05 UTC` | [`.github/workflows/daily-history.yml`](.github/workflows/daily-history.yml) |
+| **ব্যাকআপ ভেরিফিকেশন** | ভোর **০৫:০০** | `23:00 UTC` | [`.github/workflows/daily-history.yml`](.github/workflows/daily-history.yml) |
 
 ---
 
-## 📜 লাইসেন্স ও সৌজন্য
+## 🏢 নির্মাতা ও কারিগরি সহায়তা (Developer & Support)
 
-- প্রজেক্ট লাইসেন্স: [MIT License](LICENSE)
-- কারিগরি সহায়তা ও নির্মাতা: [Royal Technologies](https://www.royaltechbd.com/)
+<div align="center">
+
+### **Royal Technologies**
+*আধুনিক ওয়েব অ্যাপ্লিকেশন, অটোমেশন ইঞ্জিন ও এন্টারপ্রাইজ সফটওয়্যার সমাধান*
+
+| বিবরণ | তথ্য |
+|:---|:---|
+| 🏛️ **প্রতিষ্ঠান** | **Royal Technologies** |
+| 📍 **ঠিকানা** | D - 408, Housing Estate, Kushtia -7000 |
+| 📧 **ইমেইল** | [info@royaltechbd.com](mailto:info@royaltechbd.com) |
+| 🌐 **ওয়েবসাইট** | [https://www.royaltechbd.com](https://www.royaltechbd.com) |
+| 📞 **মোবাইল / হটলাইন** | [`01552333272`](tel:+8801552333272) |
+
+[![Website](https://img.shields.io/badge/🌐_Visit_Website-www.royaltechbd.com-065f46?style=for-the-badge)](https://www.royaltechbd.com)
+[![Email](https://img.shields.io/badge/📧_Email-info@royaltechbd.com-D4AF37?style=for-the-badge)](mailto:info@royaltechbd.com)
+[![Call](https://img.shields.io/badge/📞_Phone-01552333272-0F172A?style=for-the-badge)](tel:+8801552333272)
+
+</div>
+
+---
+
+<div align="center">
+
+📜 **লাইসেন্স:** [MIT License](LICENSE) &nbsp;•&nbsp; © **Royal Technologies** — *D - 408, Housing Estate, Kushtia -7000*
+
+</div>
