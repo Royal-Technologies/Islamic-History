@@ -2,10 +2,19 @@ name: Daily Islamic History Generation & Publishing
 
 on:
   schedule:
-    # ১. প্রধান রান: প্রতিদিন রাত ১২:০৫ বাংলাদেশ সময় (18:05 UTC) — নতুন দিন শুরু হতেই রেডি
-    - cron: '5 18 * * *'
-    # ২. সেফটি চেক: প্রতিদিন ভোর ০৫:০০ বাংলাদেশ সময় (23:00 UTC) — সকাল ৬টার ১ ঘণ্টা আগে নিশ্চিতকরণ
-    - cron: '0 23 * * *'
+    # অফ-পিক মিনিট ব্যবহার করা হয়েছে যাতে GitHub Actions-এর :00/:05 পিক-লোডে জব ড্রপ না হয় (Asia/Dhaka = UTC+6)
+    # ১. প্রধান রান: রাত ১২:১৭ বাংলাদেশ সময় (18:17 UTC)
+    - cron: '17 18 * * *'
+    # ২. ব্যাকআপ স্লট: রাত ০২:৪৩ বাংলাদেশ সময় (20:43 UTC)
+    - cron: '43 20 * * *'
+    # ৩. ভোরের ব্যাকআপ: ভোর ০৫:১৯ বাংলাদেশ সময় (23:19 UTC)
+    - cron: '19 23 * * *'
+    # ৪. সকালের চূড়ান্ত নিশ্চয়তা: সকাল ০৭:৩৭ বাংলাদেশ সময় (01:37 UTC)
+    - cron: '37 1 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/daily-history.yml'
   workflow_dispatch:
     inputs:
       category:
@@ -36,12 +45,27 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
+      - name: Check if Today's Card Already Published
+        id: check_today
+        shell: bash
+        run: |
+          TODAY=$(TZ=Asia/Dhaka date +'%Y-%m-%d')
+          echo "today=$TODAY" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "\"date\": \"$TODAY\"" cards/today.json 2>/dev/null; then
+            echo "Today ($TODAY) Islamic history card is already published. Skipping duplicate scheduled run."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Setup Node.js 22
+        if: steps.check_today.outputs.skip != 'true'
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
       - name: Install Dependencies
+        if: steps.check_today.outputs.skip != 'true'
         run: |
           if [ -f package-lock.json ]; then
             npm ci
@@ -50,6 +74,7 @@ jobs:
           fi
 
       - name: Generate Daily Islamic History Card (1080x1080 PNG)
+        if: steps.check_today.outputs.skip != 'true'
         run: |
           CMD="node scripts/generate-history.js"
           if [ -n "${{ github.event.inputs.uid }}" ]; then
@@ -58,6 +83,7 @@ jobs:
           $CMD
 
       - name: Commit & Push Daily Assets
+        if: steps.check_today.outputs.skip != 'true'
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
@@ -65,6 +91,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit (already up to date)."
           else
-            git commit -m "chore(daily): publish today's islamic history card $(date +'%Y-%m-%d') [skip ci]"
+            git commit -m "chore(daily): publish today's islamic history card ${{ steps.check_today.outputs.today }} [skip ci]"
             git push
           fi
