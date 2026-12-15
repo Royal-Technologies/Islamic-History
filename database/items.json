@@ -1493,11 +1493,11 @@
     "reference": "বাংলাদেশের স্বাধীনতা দলিলপত্র",
     "tags": "বাংলাদেশ, বিজয় দিবস, ঢাকা, উম্মাহ",
     "priority": 1,
-    "used_count": 0,
-    "last_used_at": null,
+    "used_count": 1,
+    "last_used_at": "2026-12-15T20:51:21.172Z",
     "is_active": 1,
     "created_at": "2026-12-02 07:49:12",
-    "updated_at": "2026-12-02 07:49:12"
+    "updated_at": "2026-12-15T20:51:21.172Z"
   },
   {
     "id": 768,
@@ -1518,11 +1518,11 @@
     "reference": "বাহরাইন জাতীয় ইতিহাস আর্কাইভ",
     "tags": "বাহরাইন, ইসলামিক ব্যাংকিং, আরব বিশ্ব, স্বাধীনতা",
     "priority": 2,
-    "used_count": 0,
-    "last_used_at": null,
+    "used_count": 1,
+    "last_used_at": "2026-12-15T20:51:21.172Z",
     "is_active": 1,
     "created_at": "2026-12-02 07:49:12",
-    "updated_at": "2026-12-02 07:49:12"
+    "updated_at": "2026-12-15T20:51:21.172Z"
   },
   {
     "id": 739,
@@ -14668,11 +14668,11 @@
     "reference": "কেমব্রিজ ইতিহাস ও মাকরিজি",
     "tags": "মামলুক, কায়রো, মিসর, ইতিহাস",
     "priority": 3,
-    "used_count": 0,
-    "last_used_at": null,
+    "used_count": 1,
+    "last_used_at": "2026-12-15T20:51:21.172Z",
     "is_active": 1,
     "created_at": "2026-12-02 07:49:12",
-    "updated_at": "2026-12-02 07:49:12"
+    "updated_at": "2026-12-15T20:51:21.172Z"
   },
   {
     "id": 174,
